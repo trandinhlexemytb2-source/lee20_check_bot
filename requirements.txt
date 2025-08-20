@@ -1,0 +1,4 @@
+requests
+aiogram
+httpx
+python-telegram-bot
